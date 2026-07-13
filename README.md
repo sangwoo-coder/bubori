@@ -1,1 +1,1 @@
-# bubori
+print("bubori")
